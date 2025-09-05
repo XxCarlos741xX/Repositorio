@@ -1,0 +1,9 @@
+Paleta de Color de la pagina
+
+Azul hielo — #A9D6E5
+
+Azul oscuro glaciar — #2B7A78
+
+Gris frío — #5C6B73
+
+Blanco nieve — #F0F5F9
